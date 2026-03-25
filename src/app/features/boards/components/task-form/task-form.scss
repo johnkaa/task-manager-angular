@@ -1,0 +1,8 @@
+.dialog-content {
+    min-width: 300px;
+    overflow: hidden;
+    &__field {
+        padding-top: 10px;
+        width: 100%;
+  }
+}

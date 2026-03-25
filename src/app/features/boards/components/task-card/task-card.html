@@ -1,0 +1,9 @@
+<mat-card class="task-card">
+  <div class="task-card__content">
+    {{ task.title }}
+  </div>
+
+  <button class="task-card__button" mat-icon-button color="warn" (click)="onDelete()">
+    <mat-icon>delete</mat-icon>
+  </button>
+</mat-card>

@@ -1,0 +1,30 @@
+.task-card {
+  background: white;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+  cursor: grab;
+  transition: 0.2s;
+  position: relative;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: row;
+  overflow: hidden;
+  &:hover {
+    transform: translateY(-1px);
+  }
+
+  &__button {
+    opacity: 0.6;
+    transition: opacity 0.2s;
+    cursor: pointer;
+    border: none;
+    background-color: transparent;
+
+    &:hover {
+      opacity: 1;
+    }
+  }
+}

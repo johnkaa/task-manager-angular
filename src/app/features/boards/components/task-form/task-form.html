@@ -1,0 +1,15 @@
+<h2 mat-dialog-title>Create a task</h2>
+
+<mat-dialog-content class="dialog-content">
+  <mat-form-field appearance="outline" class="dialog-content__field">
+    <mat-label>Task title</mat-label>
+    <input matInput [(ngModel)]="title" />
+  </mat-form-field>
+</mat-dialog-content>
+
+<mat-dialog-actions align="end">
+  <button mat-button (click)="close()">Cancel</button>
+  <button mat-raised-button color="primary" (click)="submit()" [disabled]="!title.trim()">
+    Create
+  </button>
+</mat-dialog-actions>

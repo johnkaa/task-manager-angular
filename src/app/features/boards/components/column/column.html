@@ -1,0 +1,21 @@
+<div
+  class="column"
+  cdkDropList
+  [id]="status"
+  [cdkDropListData]="filteredTasks"
+  [cdkDropListConnectedTo]="['todo','in-progress','done']"
+  (cdkDropListDropped)="onDrop($event)"
+>
+  <h3>{{ title }}</h3>
+
+  <div
+    *ngFor="let task of filteredTasks"
+    cdkDrag
+    [cdkDragData]="task"
+  >
+    <app-task-card 
+      [task]="task"
+      (delete)="onDelete($event)"
+     />
+  </div>
+</div>
